@@ -1,8 +1,9 @@
 *{
-    /* margin: 0; */
+    
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
+    scroll-margin-top: 100px;
 }
 
 :root{
@@ -21,6 +22,13 @@ body{
     padding-top: 80px;
 }
 
+html,
+body{
+    max-width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
 .navbar{
     width: 100%;
     min-height: 80px;
@@ -29,10 +37,12 @@ body{
     justify-content: space-between;
     align-items: center;
     background: #080f20;
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
     z-index: 100;
     border-bottom: 1px solid rgba(255,255,255,0.08);
+    box-sizing: border-box;
     
 }
 
@@ -182,12 +192,10 @@ body{
     position: absolute;
     z-index: 3;
     padding: 10px 16px;
-    /* background: #112748; */
-    /* border: 1px solid #008dff; */
     border-radius: 10px;
     color: #00c8ff;
     font-weight: bold;
-    /* box-shadow: 0 0 20px #007bff35; */
+    
 }
 
 .html {
@@ -552,6 +560,7 @@ footer span {
     .navbar {
         padding: 12px 4%;
         min-height: 65px;
+        margin-right: 5px;
     }
 
     .logo {
@@ -560,6 +569,7 @@ footer span {
 
     .navbar nav {
         gap: 12px;
+
     }
 
     .navbar nav a {
@@ -654,7 +664,7 @@ footer span {
 @media (max-width: 576px) {
    
     .navbar {
-        padding: 12px 3%;
+        padding: 12px 7%;
     }
 
     .logo {
@@ -793,22 +803,4 @@ footer span {
 
 }
 
-/* Prevent Horizontal Scrolling */
-html,
-body {
-    max-width: 100%;
-    overflow-x: hidden;
-}
 
-
-
-.navbar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;  
-  background: #080f20;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  box-sizing: border-box;
-}
